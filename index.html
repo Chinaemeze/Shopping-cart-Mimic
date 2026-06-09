@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Mimic</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <nav class="navbar">
+                <div class="nav-logo-holder">
+                    <img src="./asset/honeys-air-and-solar-logo-1.png" alt="Logo" class="nav-logo">
+                </div>
+
+                <button class="shopping-cart" data-action="openoverlay">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <div class="cart-number"></div>
+                </button>
+            </nav>
+        </header>
+        <main>
+            <h1 class="main-heading">Pick and add to cart</h1>
+
+            <div class="items-container">
+                <p class="empty-array-text">View added items here</p>
+
+                <!-- card definition -->
+                <div class="item-card">
+                    <h2 class="product-name"></h2>
+                    <p class="product-id"></p>
+                    <div class="card-buttons-container">
+                        <button class="buy-button clickies" data-action="addtocart">Add to cart</button>
+                        <button class="remove-button clickies" data-action="removefromcart">Remove</button>
+                    </div>
+                </div>
+            </div>
+
+            <form action="#" class="add-items-form">
+                <label for="add-item">Item Name</label>
+                <input type="text" placeholder="Enter Product to add to list" name="add-item" id="add-item-input">
+                <button type="submit" class="clickies add-prod-button" data-action="additem">Add</button>
+            </form>
+        </main>
+
+        <!-- Overlay -->
+        <div class="ouerlay outer-overlay">
+            <ion-icon name="close-outline" class="close-outline-icon" data-action="closeoverlay"></ion-icon>
+            <h2>Items In Cart</h2>
+            <ul class="overlay inner-overlay">
+                <p class="empty-cart-text">View items in cart here</p>
+
+                <!-- list item template -->
+                <template id="cart-list-item-template">
+                    <!-- list card -->
+                    <li class="cart-item-template">
+                        <div class="card">
+                            <p class="cart-item-product-id"></p>
+                            <p class="cart-item-product-name"></p>
+                            <button class="clickies trash-icon-button" data-action="removefromcart">
+                                <ion-icon name="trash-outline"></ion-icon>
+                            </button>
+                        </div>
+                    </li>
+                </template>
+
+            </ul>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <!-- Ion icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

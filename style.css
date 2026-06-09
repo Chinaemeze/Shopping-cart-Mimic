@@ -1,0 +1,218 @@
+html {
+    font-size: 62.5%;
+    font-family: sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#app {
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid red;
+    padding: 0 1rem;
+    margin-bottom: 2rem;
+}
+
+.nav-logo-holder {
+    width: 8%;
+
+    .nav-logo {
+        width: 100%;
+    }
+}
+
+.shopping-cart {
+    background-color: greenyellow;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    border-radius: 8px;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+.shopping-cart:hover {
+    transform: scale(1.03);
+}
+
+.cart-number {
+    width: 50%;
+    aspect-ratio: 1/1;
+    background-color: #be3232;
+    border-radius: 50%;
+    position: absolute;
+    top: -20%;
+    right: -20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: wheat;
+}
+
+.main-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.items-container {
+    width: 80%;
+    margin: 0 auto;
+    border: 1px solid grey;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.3rem;
+}
+
+.item-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    border: 1px solid lightgrey;
+    border-radius: 9px;
+    padding: 1rem;
+}
+
+.card-buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.clickies {
+    border: 0;
+    outline: 0;
+    padding: 1rem;
+    font-size: 1.3rem;
+    border-radius: 8px;
+}
+
+.buy-button {
+    background-color: #868eb4;
+}
+
+.buy-button:hover {
+    background-color: #4e64d5;
+}
+
+.remove-button {
+    background-color: #e14848;
+}
+
+.remove-button:hover {
+    background-color: #cf0202;
+}
+
+.add-items-form {
+    margin: 0 auto;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    label,
+    input {
+        font-size: 1.5rem;
+    }
+
+    input {
+        padding: 1rem;
+        border-radius: 8px;
+        border: 2px solid lightgray;
+
+    }
+
+    .add-prod-button {
+        background-color: #be3232;
+        color: lightgrey;
+    }
+    .add-prod-button:hover {
+        background-color: #cf0202;
+        color: #fff;
+    }
+}
+
+.outer-overlay {
+    /* The core 'frosted' effect */
+    background: rgba(255, 255, 255, 0.15); /* Translucent white */
+    backdrop-filter: blur(10px); /* Blurs the background behind it */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+
+    /* Basic structure */
+    border-radius: 16px;
+    padding: 2rem;
+    
+    /* The subtle border highlight */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* A soft shadow to add depth */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+
+    /* Optional: Centering (depends on layout) */
+    width: 100vw;
+    height: 100vh;
+
+    position: absolute;
+    top: 0;
+
+    h2 {
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 3rem;
+    }
+}
+
+.close-outline-icon {
+    margin-left: 90%;
+    font-size: 3rem;
+}
+
+.inner-overlay {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.empty-cart-text {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10rem;
+    background-color: gainsboro;
+    padding: 1rem;
+    font-size: 2rem;
+    border-radius: 10px;
+}
+
+.trash-icon-button {
+    transition: all 0.3s ease-in-out;
+}
+
+.trash-icon-button:hover {
+    background-color: #e14848;
+}
